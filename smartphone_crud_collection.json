@@ -1,0 +1,84 @@
+{
+  "info": {
+    "name": "Smartphone CRUD API",
+    "_postman_id": "12345678-abcd-efgh-ijkl-1234567890ab",
+    "description": "CRUD operations for Smartphone API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Smartphone",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"iPhone 15\",\n    \"brand\": \"Apple\",\n    \"price\": 999\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/smartphones",
+          "host": ["{{baseUrl}}"],
+          "path": ["smartphones"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Smartphones",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/smartphones",
+          "host": ["{{baseUrl}}"],
+          "path": ["smartphones"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Smartphone By ID",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/smartphones/{{id}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["smartphones", "{{id}}"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Smartphone",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"iPhone 15 Pro\",\n    \"brand\": \"Apple\",\n    \"price\": 1099\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/smartphones/{{id}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["smartphones", "{{id}}"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Smartphone",
+      "request": {
+        "method": "DELETE",
+        "url": {
+          "raw": "{{baseUrl}}/smartphones/{{id}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["smartphones", "{{id}}"]
+        }
+      },
+      "response": []
+    }
+  ]
+}
